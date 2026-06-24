@@ -1,0 +1,245 @@
+[
+  {
+    "id": "m1",
+    "name": "Cotton Kurta Fabric",
+    "category": "Men's Collection",
+    "price": "Rs. 1,800",
+    "rating": 4,
+    "reviews": 12,
+    "image": "https://almirah.com.pk/cdn/shop/products/AL-KT-2554_2.jpg?v=1745186022"
+  },
+  {
+    "id": "m2",
+    "name": "Wash & Wear Suiting",
+    "category": "Men's Collection",
+    "price": "Rs. 2,500",
+    "rating": 5,
+    "reviews": 8,
+    "image": "https://www.limelight.pk/cdn/shop/files/A1289SK-MED-034_3_WashAndWearSuit.jpg?v=1755604109&width=1946"
+  },
+  {
+    "id": "m3",
+    "name": "Boski / Latha Fabric",
+    "category": "Men's Collection",
+    "price": "Rs. 3,200",
+    "rating": 4,
+    "reviews": 5,
+    "image": "https://www.muhajarcloth.com/wp-content/uploads/2020/04/Original-Boski-Muhajar-Cloth-HouseModel-Wearing-1.jpg"
+  },
+  {
+    "id": "m4",
+    "name": "Summer Lawn Fabric",
+    "category": "Men's Collection",
+    "price": "Rs. 2,200",
+    "rating": 3,
+    "reviews": 3,
+    "image": "https://img.drz.lazcdn.com/static/pk/p/b332454d200577f5ae542fd1c25f0a2c.jpg_720x720q80.jpg"
+  },
+  {
+    "id": "w1",
+    "name": "Lawn 3 Piece Suit",
+    "category": "Women's Collection",
+    "price": "Rs. 3,600",
+    "rating": 5,
+    "reviews": 21,
+    "image": "https://saraclothes.com/cdn/shop/products/3P-DY23V1-31_1.jpg?v=1676979914"
+  },
+  {
+    "id": "w2",
+    "name": "Embroidered Chiffon",
+    "category": "Women's Collection",
+    "price": "Rs. 5,200",
+    "rating": 5,
+    "reviews": 14,
+    "image": "https://rangrezofficial.com/cdn/shop/products/Carnelian-8-AzureEidCollection-HaniaAmir-LuxeHandEmbellished3pcs-FestiveCollection2023.jpg?v=1691511561"
+  },
+  {
+    "id": "w3",
+    "name": "Silk / Organza Set",
+    "category": "Women's Collection",
+    "price": "Rs. 4,800",
+    "rating": 4,
+    "reviews": 9,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl3y5ztdisaTWRwBBUbD6ifoEJsk-vRYsowA&s"
+  },
+  {
+    "id": "k1",
+    "name": "Cotton Prints - Kids",
+    "category": "Kids Collection",
+    "price": "Rs. 1,200",
+    "rating": 4,
+    "reviews": 7,
+    "image": "https://img.drz.lazcdn.com/static/pk/p/0e144aacd9e185cedc978da0cbfd5729.png_720x720q80.png"
+  },
+  {
+    "id": "k2",
+    "name": "Baby Soft Lawn",
+    "category": "Kids Collection",
+    "price": "Rs. 1,500",
+    "rating": 5,
+    "reviews": 11,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPaXL1c1jKZ7zPWg5f1aM3eKhJ3FRtVcuSw&s"
+  },
+  {
+    "id": "k3",
+    "name": "Ready-to-Wear Shirt (Kids)",
+    "category": "Kids Collection",
+    "price": "Rs. 1,000",
+    "rating": 3,
+    "reviews": 4,
+    "image": "https://sitarastudio.pk/cdn/shop/files/KDS861_3.jpg?v=1757073735"
+  },
+  {
+    "id": "h1",
+    "name": "Premium Bed Sheets",
+    "category": "Home Textiles",
+    "price": "Rs. 2,800",
+    "rating": 4,
+    "reviews": 6,
+    "image": "https://www.eposh.pk/cdn/shop/products/leop.jpg?v=1646803862"
+  },
+  {
+    "id": "h2",
+    "name": "Curtains - Heavy Drape",
+    "category": "Home Textiles",
+    "price": "Rs. 1,600",
+    "rating": 3,
+    "reviews": 2,
+    "image": "https://png.pngtree.com/thumb_back/fh260/background/20230525/pngtree-red-3d-stage-with-heavy-curtains-image_2622005.jpg"
+  },
+  {
+    "id": "h3",
+    "name": "Cushion Covers Set",
+    "category": "Home Textiles",
+    "price": "Rs. 700",
+    "rating": 4,
+    "reviews": 4,
+    "image": "https://www.kuberindustries.co.in/uploads/kuberindustries/products/kuber-industries-cushion-cover--pillow-covers-for-sofa--throw-cushion-cover--polyester-cushion-cover-92293231910062_l.jpg"
+  },
+  {
+    "id": "f1",
+    "name": "Plain Cotton",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 900",
+    "rating": 4,
+    "reviews": 10,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVlcPggzPDWt5DmuWsfFTmcmRmKwwu6HHUAw&s"
+  },
+  {
+    "id": "f2",
+    "name": "Poplin Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 1,100",
+    "rating": 4,
+    "reviews": 7,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFUG0xo-1O3ZOLInONjEAfxk1pGIizghqmuQ&s"
+  },
+  {
+    "id": "f3",
+    "name": "Denim Cloth",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 2,000",
+    "rating": 4,
+    "reviews": 5,
+    "image": "https://static-01.daraz.pk/p/fc33d2f3aa27d04578f92cbb663b1eee.png"
+  },
+  {
+    "id": "f4",
+    "name": "Lawn Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 1,300",
+    "rating": 5,
+    "reviews": 12,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD288FLxF_UG7MEpLFm-l6Y-fKc5iBktOcZA&s"
+  },
+  {
+    "id": "f5",
+    "name": "Silk Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 2,500",
+    "rating": 5,
+    "reviews": 9,
+    "image": "https://regalfabricgallery.com/cdn/shop/articles/Green_Modern_Discussion_Topic_Youtube_Thumbnail_2_40aec9c4-d48b-4a43-beaf-19420b2879fd.png?v=1725950384&width=1920"
+  },
+  {
+    "id": "f6",
+    "name": "Chiffon Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 2,200",
+    "rating": 4,
+    "reviews": 6,
+    "image": "https://5.imimg.com/data5/CA/YQ/MY-18452086/poly-chiffon-fabric-500x500.jpg"
+  },
+  {
+    "id": "f7",
+    "name": "Organza Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 2,800",
+    "rating": 5,
+    "reviews": 4,
+    "image": "https://d29lkp7s2wd4pq.cloudfront.net/full/Green-Orange-and-Red-Digital-Organza-Silk-Fabric-51569.jpg"
+  },
+  {
+    "id": "f8",
+    "name": "Khaddar Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 3,200",
+    "rating": 4,
+    "reviews": 5,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp9oOZkXReu0UAhi9gTscGFQzAtcTniMbsiKuttK06Tz3j_NkB5oyiGzEGnewoK8Dx9gI&usqp=CAU"
+  },
+  {
+    "id": "f9",
+    "name": "Velvet Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 2,000",
+    "rating": 4,
+    "reviews": 5,
+    "image": "https://www.sakhifashions.com/cdn/shop/products/210119_1935373_BL-F28941_1500_D1_600x600_crop_center.jpg?v=1748089133"
+  },
+  {
+    "id": "f10",
+    "name": "Jute Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 1,300",
+    "rating": 5,
+    "reviews": 12,
+    "image": "https://www.marwalgroup.com/wp-content/uploads/2025/03/image-1.webp"
+  },
+  {
+    "id": "f11",
+    "name": "Jacquard Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 2,500",
+    "rating": 5,
+    "reviews": 9,
+    "image": "https://images.surferseo.art/1abba8a2-8610-49ab-9646-e74da80e30fa.png"
+  },
+  {
+    "id": "f12",
+    "name": "Viscose Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 2,200",
+    "rating": 4,
+    "reviews": 6,
+    "image": "https://higgsandhiggs.com/wp-content/uploads/2024/03/domotex-viscose-rama-rose-orange-1g-1.jpg"
+  },
+  {
+    "id": "f13",
+    "name": "Rib Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 2,800",
+    "rating": 5,
+    "reviews": 4,
+    "image": "https://hpsingh-storage.s3.ap-south-1.amazonaws.com/media/41208021-(4).jpg"
+  },
+  {
+    "id": "f14",
+    "name": "Polyster Fabric",
+    "category": "Fabric Type Collection",
+    "price": "Rs. 3,200",
+    "rating": 4,
+    "reviews": 5,
+    "image":"https://images.clericitessuto.it/w:600/h:400/q:90/f:best/https://shop.newtess.com/comceptw/img/micro-crepe-254-leggera-001-1.jpg"
+  }
+]
